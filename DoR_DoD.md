@@ -5,7 +5,7 @@
 - [ ] Dependencies identified
 - [ ] Estimated by the team
 
-# Definition of Done (DoR)
+# Definition of Done (DoD)
 -[ ] Code complete and reviewed
 -[ ] Acceptance criteria met
 -[ ] Unit tests pass
